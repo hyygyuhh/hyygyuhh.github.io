@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="is-loading" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <style>
+      html,
+      body {
+        min-height: 100%;
+        margin: 0;
+        background: #000;
+      }
+
+      html.is-loading,
+      html.is-loading body,
+      #site-loader {
+        background: #000;
+      }
+    </style>
+    <link rel="icon" href="/images/brand-logo-icon.png" type="image/png">
+    <link rel="preload" href="/fonts/zi-yue-ying-yin-song.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/images/loader-p1-logo-transparent.png" as="image" type="image/png">
+    <link rel="preload" href="/images/brand-logo-full.png" as="image" type="image/png">
+    <link rel="preload" href="/images/splash-screen.png" as="image" type="image/png">
+    <link rel="preload" href="/images/jellyfish-paper-wide.png" as="image" type="image/png">
+    <link rel="preload" href="/images/mineradio-word-dark.png" as="image" type="image/png">
+    <link rel="preload" href="/images/mineradio-word-light.png" as="image" type="image/png">
+    <link rel="preload" href="/models/ascii-jellyfish.glb" as="fetch" type="model/gltf-binary" crossorigin>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Mineradio Pro — 视觉粒子·流体城市·3D 歌单·桌面歌词。支持 macOS / Windows / Android 手机，在线体验 mineradio.art。">
+    <title>Mineradio Pro · 视觉粒子音乐播放器</title>
+    <link rel="stylesheet" href="/loader.css?v=20260715-2">
+    <script type="module" crossorigin src="/assets/index-Ct9Ntt5q.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DV0eB0Yh.css">
+  </head>
+  <body>
+    <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="页面加载中">
+      <span class="site-loader__sr-only">页面加载中</span>
+
+      <div class="site-loader__cabinet">
+        <svg class="site-loader__shape-defs" width="0" height="0" aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="loader-crt-screen-shape" clipPathUnits="objectBoundingBox">
+              <path d="M .047 .022 C .28 0 .72 0 .953 .022 C .988 .08 1 .28 .996 .5 C 1 .72 .988 .92 .953 .978 C .72 1 .28 1 .047 .978 C .012 .92 0 .72 .004 .5 C 0 .28 .012 .08 .047 .022 Z" />
+            </clipPath>
+          </defs>
+        </svg>
+
+        <div class="site-loader__bezel">
+          <canvas id="loader-crt-canvas" class="site-loader__crt-canvas" aria-hidden="true"></canvas>
+          <div class="site-loader__screen">
+          <div class="site-loader__boot-screen" aria-hidden="true"></div>
+          <div class="site-loader__noise"></div>
+          <div class="site-loader__scanlines"></div>
+          <div class="site-loader__vignette"></div>
+
+          <p class="site-loader__corner site-loader__corner--end">39.9042 N // 116.4074 E</p>
+
+          <div class="site-loader__terminal" aria-hidden="true">
+            <p class="site-loader__terminal-title">LOADING</p>
+            <span class="site-loader__terminal-rule"></span>
+            <div class="site-loader__terminal-lines">
+              <span>Loading environment...</span>
+              <span>Setting up WebGL environment...</span>
+              <span>Optimizing render pipeline...</span>
+              <span>Initializing visual system...</span>
+              <span>&gt; Just a moment...</span>
+            </div>
+
+            <p class="site-loader__terminal-assets">
+              Assets : <span id="loader-assets-count">0</span> / 20
+            </p>
+            <span class="site-loader__terminal-progress"><span></span></span>
+
+            <p class="site-loader__terminal-welcome">WELCOME</p>
+            <span class="site-loader__terminal-rule"></span>
+            <div class="site-loader__terminal-identity">
+              <span>NAME</span><span>: Mineradio</span>
+              <span>ROLE</span><span>: Music Player</span>
+              <span>FIELD</span><span>: Interactive / Audio / WebGL</span>
+              <span>MODE</span><span>: Immersive Visual</span>
+              <span>FROM</span><span>: China</span>
+            </div>
+
+            <p class="site-loader__terminal-transition">
+              Transitioning to scene...<br><span>_</span>
+            </p>
+          </div>
+
+          <div class="site-loader__content">
+            <p id="loader-wordmark" class="site-loader__wordmark">{MINERADIO}</p>
+
+            <img
+              id="loader-p1-logo"
+              class="site-loader__p1-logo"
+              src="/images/loader-p1-logo-transparent.png"
+              alt=""
+              width="3530"
+              height="1932"
+              decoding="async"
+              fetchpriority="high"
+              aria-hidden="true"
+            >
+
+            <div class="site-loader__action">
+              <button
+                id="loader-enter"
+                class="site-loader__enter"
+                type="button"
+                disabled
+                aria-hidden="true"
+              >CLICK TO ENTER</button>
+            </div>
+          </div>
+
+          <p class="site-loader__footer">MINERADIO // IMMERSIVE MUSIC PLAYER</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="app"></div>
+    <script src="/loader-crt.js?v=20260715-2"></script>
+    <script src="/loader.js?v=20260715-2"></script>
+  </body>
+</html>

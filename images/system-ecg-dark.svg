@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="44" viewBox="0 0 1600 44" role="img" aria-label="Mineradio system signal">
+  <defs>
+    <filter id="wideGlow" x="-4%" y="-220%" width="108%" height="540%">
+      <feGaussianBlur stdDeviation="5.2"/>
+    </filter>
+    <filter id="coreGlow" x="-4%" y="-160%" width="108%" height="420%">
+      <feGaussianBlur stdDeviation="1.7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="grain" x="-2%" y="-30%" width="104%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency=".82 .18" numOctaves="2" seed="26" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .085"/>
+      </feComponentTransfer>
+    </filter>
+    <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="1" fill="#b9cff8" opacity=".035"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="44" fill="#020612"/>
+  <rect width="1600" height="44" fill="url(#scan)"/>
+  <path
+    d="M0 24 C44 23 62 25 96 23 S152 26 190 23 S248 25 290 23 S350 26 396 23 S458 25 502 23 S562 26 610 23 S674 25 722 23 S790 26 838 23 S900 25 944 23 S1002 27 1040 23 L1056 22 L1068 25 L1081 18 L1093 29 L1105 9 L1117 37 L1128 3 L1140 41 L1152 12 L1164 32 L1176 17 L1188 27 L1202 20 L1218 25 C1254 22 1280 26 1322 23 S1380 25 1422 23 S1482 26 1520 23 S1570 24 1600 23"
+    fill="none"
+    stroke="#6f94cd"
+    stroke-width="9"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity=".24"
+    filter="url(#wideGlow)"
+  />
+  <path
+    d="M0 24 C44 23 62 25 96 23 S152 26 190 23 S248 25 290 23 S350 26 396 23 S458 25 502 23 S562 26 610 23 S674 25 722 23 S790 26 838 23 S900 25 944 23 S1002 27 1040 23 L1056 22 L1068 25 L1081 18 L1093 29 L1105 9 L1117 37 L1128 3 L1140 41 L1152 12 L1164 32 L1176 17 L1188 27 L1202 20 L1218 25 C1254 22 1280 26 1322 23 S1380 25 1422 23 S1482 26 1520 23 S1570 24 1600 23"
+    fill="none"
+    stroke="#8faee0"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity=".72"
+    filter="url(#coreGlow)"
+  />
+  <path
+    d="M0 24 C44 23 62 25 96 23 S152 26 190 23 S248 25 290 23 S350 26 396 23 S458 25 502 23 S562 26 610 23 S674 25 722 23 S790 26 838 23 S900 25 944 23 S1002 27 1040 23 L1056 22 L1068 25 L1081 18 L1093 29 L1105 9 L1117 37 L1128 3 L1140 41 L1152 12 L1164 32 L1176 17 L1188 27 L1202 20 L1218 25 C1254 22 1280 26 1322 23 S1380 25 1422 23 S1482 26 1520 23 S1570 24 1600 23"
+    fill="none"
+    stroke="#eef4ff"
+    stroke-width="1.55"
+    stroke-dasharray=".1 6.4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity=".96"
+  />
+  <rect width="1600" height="44" fill="#ffffff" opacity=".055" filter="url(#grain)"/>
+</svg>
